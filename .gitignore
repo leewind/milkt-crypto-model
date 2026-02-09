@@ -1,0 +1,7 @@
+.cursor
+openspec
+AGENTS.md
+config.ini
+**/__pycache__
+*.ini
+.venv/
